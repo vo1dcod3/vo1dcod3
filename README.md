@@ -4,19 +4,19 @@ Desarrollador web con foco en frontend (Angular), ampliando mi perfil hacia el d
 
 ## Stack
 
-**Backend**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-
 **Frontend**
 
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+**Backend**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 
 **DevOps & Herramientas**
 
@@ -41,7 +41,7 @@ Aplicación completa con autenticación JWT, dashboard con métricas y gráficos
 
 ## Desarrollo asistido con IA
 
-Integro herramientas de IA (Claude) en mi flujo de trabajo para aprender y construir más rápido: escribo el código y uso la IA como apoyo en diseño, revisión y depuración.
+Aplico un flujo de trabajo estructurado con IA (Claude): skills especializadas, sesiones con contexto persistente y una base de conocimiento propia para mantener consistencia y calidad en cada proyecto. Escribo el código y tomo las decisiones; la IA me apoya en diseño, revisión y depuración, y acelera mi aprendizaje.
 
 ## Contacto
 
